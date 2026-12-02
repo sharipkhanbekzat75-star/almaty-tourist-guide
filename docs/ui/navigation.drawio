@@ -1,0 +1,145 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="rf1AiikukV7d0EM98Bow">
+    <mxGraphModel dx="1030" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-16" edge="1" parent="1" source="HK8IS73xaGMlHfVFDtvD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HK8IS73xaGMlHfVFDtvD-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-17" connectable="0" parent="HK8IS73xaGMlHfVFDtvD-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Маршрут құру батырмасы" vertex="1">
+          <mxGeometry relative="1" x="0.1286" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;Жер туралы (Т2)&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="530" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Көрікті жерлер тізімі (Т1)" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-8" edge="1" parent="1" source="HK8IS73xaGMlHfVFDtvD-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HK8IS73xaGMlHfVFDtvD-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-11" connectable="0" parent="HK8IS73xaGMlHfVFDtvD-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Іздеу батырмасы" vertex="1">
+          <mxGeometry relative="1" x="-0.0712" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-26" edge="1" parent="1" source="HK8IS73xaGMlHfVFDtvD-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.088;exitY=1.03;exitDx=0;exitDy=0;exitPerimeter=0;" target="HK8IS73xaGMlHfVFDtvD-4">
+          <mxGeometry relative="1" x="-0.1427" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-28" connectable="0" parent="HK8IS73xaGMlHfVFDtvD-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Әкімші батырмасы" vertex="1">
+          <mxGeometry relative="1" x="0.2809" y="-3" as="geometry">
+            <mxPoint x="13" y="29" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Басты бет (Т1, Т5)" vertex="1">
+          <mxGeometry height="60" width="120" x="30" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-29" edge="1" parent="1" source="HK8IS73xaGMlHfVFDtvD-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HK8IS73xaGMlHfVFDtvD-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-30" connectable="0" parent="HK8IS73xaGMlHfVFDtvD-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Сақтау батырмасы" vertex="1">
+          <mxGeometry relative="1" x="-0.5662" y="-2" as="geometry">
+            <mxPoint x="-18" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Әкімші: жер қосу (Т6, Т7, Т8)" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-22" edge="1" parent="1" source="HK8IS73xaGMlHfVFDtvD-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HK8IS73xaGMlHfVFDtvD-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-23" connectable="0" parent="HK8IS73xaGMlHfVFDtvD-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Түзету батырмасы" vertex="1">
+          <mxGeometry relative="1" x="-0.4149" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Маршрут қатесі (Т7)" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-18" edge="1" parent="1" source="HK8IS73xaGMlHfVFDtvD-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HK8IS73xaGMlHfVFDtvD-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-19" connectable="0" parent="HK8IS73xaGMlHfVFDtvD-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Құру батырмасы" vertex="1">
+          <mxGeometry relative="1" x="-0.099" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-20" edge="1" parent="1" source="HK8IS73xaGMlHfVFDtvD-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HK8IS73xaGMlHfVFDtvD-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-21" connectable="0" parent="HK8IS73xaGMlHfVFDtvD-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Қате болса (орын таңдалмаса)" vertex="1">
+          <mxGeometry relative="1" x="-0.2609" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;Маршрут құру (Т3)&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="670" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-24" edge="1" parent="1" source="HK8IS73xaGMlHfVFDtvD-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-25" connectable="0" parent="HK8IS73xaGMlHfVFDtvD-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;Басты бетке батырмасы&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2881" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Маршрут нәтижесі (Т3)" vertex="1">
+          <mxGeometry height="60" width="120" x="460" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-12" edge="1" parent="1" source="HK8IS73xaGMlHfVFDtvD-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HK8IS73xaGMlHfVFDtvD-1">
+          <mxGeometry relative="1" x="0.0909" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-13" connectable="0" parent="HK8IS73xaGMlHfVFDtvD-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Жолды басу" vertex="1">
+          <mxGeometry relative="1" x="-0.1273" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-14" edge="1" parent="1" source="HK8IS73xaGMlHfVFDtvD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HK8IS73xaGMlHfVFDtvD-2">
+          <mxGeometry relative="1" x="0.1364" as="geometry" />
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-15" connectable="0" parent="HK8IS73xaGMlHfVFDtvD-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Артқа батырмасы" vertex="1">
+          <mxGeometry relative="1" x="-0.1727" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-31" edge="1" parent="1" source="HK8IS73xaGMlHfVFDtvD-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.935;entryY=1.057;entryDx=0;entryDy=0;entryPerimeter=0;" target="HK8IS73xaGMlHfVFDtvD-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="140" y="255" />
+              <mxPoint x="142.2" y="255" />
+            </Array>
+            <mxPoint x="140" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-32" connectable="0" parent="HK8IS73xaGMlHfVFDtvD-31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;Басты бетке батырмасы&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0234" y="-5" as="geometry">
+            <mxPoint x="13" y="-44" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-33" edge="1" parent="1" source="HK8IS73xaGMlHfVFDtvD-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.667;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HK8IS73xaGMlHfVFDtvD-3">
+          <mxGeometry relative="1" x="-0.0256" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="220" />
+              <mxPoint x="410" y="20" />
+              <mxPoint x="110" y="20" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HK8IS73xaGMlHfVFDtvD-34" connectable="0" parent="HK8IS73xaGMlHfVFDtvD-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Басты бетке батырмасы" vertex="1">
+          <mxGeometry relative="1" x="0.5462" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
